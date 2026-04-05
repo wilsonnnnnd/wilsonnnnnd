@@ -18,6 +18,8 @@ I’ve built and shipped:
 
 Always building. Always improving.
 
+![Coding Gif](https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif)
+
 ---
 
 ```jsx
