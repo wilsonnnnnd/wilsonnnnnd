@@ -1,24 +1,10 @@
-# 👋 Hey, I'm Weimeng Ding (Wilson) 🐼
+# 👋 Weimeng Ding (Wilson) 🐼
 
-💻 **Full-Stack Engineer** | ⚡ **AI-Native Builder** | 🚀 **Real-time Systems**
-
-Full stack Developer | TypeScript | React | .Net | Python | Node.js | Expo | AWS | Firebase
-
-Currently working with:
-- ⚛️ React / React Native (Expo)
-- 🚀 Node.js / .NET backend systems
-- 🔗 GraphQL, REST & WebSocket
-- ☁️ Docker, CI/CD & cloud infrastructure
-
-I’ve built and shipped:
-- 📱 Real-time mobile apps with offline-first architecture  
-- 🏢 Enterprise systems supporting 10k+ daily transactions  
-- 🤖 Local AI systems with memory, automation & LLM integration  
-
-Always building. Always improving.
+💻 **Full-Stack Developer**  
+⚡ TypeScript | React | React Native (Expo) | Node.js | .NET | Python  
+☁️ AWS | Firebase | GraphQL | REST APIs | Docker  
 
 ![Coding Gif](https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif)
-
 ---
 
 ```jsx
@@ -27,14 +13,20 @@ import React from 'react';
 const Wilson = () => {
   const developer = {
     name: 'Weimeng Ding',
-    role: 'Full-Stack Engineer',
-    focus: ['Real-time Systems', 'AI Applications', 'Mobile & Web'],
-    stack: {
-      frontend: ['React', 'React Native (Expo)', 'Next.js'],
-      backend: ['Node.js', '.NET', 'GraphQL', 'REST'],
-      data: ['PostgreSQL', 'Firebase', 'Redis'],
-      devOps: ['Docker', 'CI/CD', 'Cloud']
-    },
+    role: 'Full-Stack Developer',
+    stack: [
+      'TypeScript',
+      'React',
+      'React Native (Expo)',
+      'Node.js',
+      '.NET',
+      'Python',
+      'AWS',
+      'Firebase',
+      'GraphQL',
+      'REST APIs',
+      'Docker'
+    ],
     location: 'Melbourne, AU',
     email: 'wilson.ding.wm@gmail.com',
     website: 'https://weimengding.online/'
