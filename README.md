@@ -2,8 +2,7 @@
 
 💻 **Full-Stack Engineer** | ⚡ **AI-Native Builder** | 🚀 **Real-time Systems**
 
-I build scalable, production-ready applications across web and mobile —  
-with a strong focus on **real-time systems, performance, and user experience**.
+Full stack Developer | TypeScript | React | .Net | Python | Node.js | Expo | AWS | Firebase
 
 Currently working with:
 - ⚛️ React / React Native (Expo)
