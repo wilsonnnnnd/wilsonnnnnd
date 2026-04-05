@@ -1,35 +1,50 @@
-# 👋 Hello World! I'm Weimeng Ding 🐼
-🎯 **Web & Mobile Developer** | 💡 **Lifelong Learner** | 🚀 **Problem Solver**
+# 👋 Hey, I'm Weimeng Ding (Wilson) 🐼
 
-I love building scalable and user-friendly solutions across web and mobile.  
-Currently sharpening my skills in **React Native (Expo)**, **React.js**, **Node.js**, and **DevOps**.  
-Always curious. Always shipping.
+💻 **Full-Stack Engineer** | ⚡ **AI-Native Builder** | 🚀 **Real-time Systems**
 
+I build scalable, production-ready applications across web and mobile —  
+with a strong focus on **real-time systems, performance, and user experience**.
 
-![Coding Gif](https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif)
+Currently working with:
+- ⚛️ React / React Native (Expo)
+- 🚀 Node.js / .NET backend systems
+- 🔗 GraphQL, REST & WebSocket
+- ☁️ Docker, CI/CD & cloud infrastructure
+
+I’ve built and shipped:
+- 📱 Real-time mobile apps with offline-first architecture  
+- 🏢 Enterprise systems supporting 10k+ daily transactions  
+- 🤖 Local AI systems with memory, automation & LLM integration  
+
+Always building. Always improving.
+
+---
 
 ```jsx
 import React from 'react';
 
 const Wilson = () => {
-  const [developer] = React.useState({
+  const developer = {
     name: 'Weimeng Ding',
-    languages: ['English', 'Chinese'],
-    frontend: ['⚛️ React.js', '🖖 Vue.js', '📱 React Native (Expo)', '🎨 UI/UX Design'],
-    backend: ['🚀 Node.js', '🐘 Express.js', '🐘 PHP'],
-    database: ['📊 MySQL', '🗄️ SQL Server', '🔥 Firebase Realtime DB'],
-    devOps: ['🛠️ Git / Bitbucket', '☁️ Azure', '☁️ Firebase Hosting'],
-    data: ['📈 D3.js', '🔗 GraphQL', '📦 REST APIs'],
-    status: '💻 Full-stack Developer',
-    email: '📧 wilson.ding.wm@gmail.com',
-    website: '🌐 https://weimengding.online/'
-  });
+    role: 'Full-Stack Engineer',
+    focus: ['Real-time Systems', 'AI Applications', 'Mobile & Web'],
+    stack: {
+      frontend: ['React', 'React Native (Expo)', 'Next.js'],
+      backend: ['Node.js', '.NET', 'GraphQL', 'REST'],
+      data: ['PostgreSQL', 'Firebase', 'Redis'],
+      devOps: ['Docker', 'CI/CD', 'Cloud']
+    },
+    location: 'Melbourne, AU',
+    email: 'wilson.ding.wm@gmail.com',
+    website: 'https://weimengding.online/'
+  };
 
   return (
     <div>
       <h1>{developer.name}</h1>
-      <p>{developer.status}</p>
+      <p>{developer.role}</p>
     </div>
   );
 };
+
 export default Wilson;
