@@ -2,7 +2,7 @@
 
 💻 **Full-Stack Developer**  
 ⚡ TypeScript | React | React Native (Expo) | Node.js | .NET | Python  
-☁️ AWS | Firebase | GraphQL | REST APIs | Docker  
+☁️ AWS | Firebase | Railways | GraphQL | REST APIs | Docker  
 
 ![Coding Gif](https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif)
 ---
