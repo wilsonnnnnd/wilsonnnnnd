@@ -16,7 +16,7 @@ I build web apps and developer tools, with a focus on making everyday workflows 
 | [TillOS](https://www.weimengding.online/projects/tillos) | A point-of-sale project exploring day-to-day store operations and the engineering behind them. |
 | [Personal Workbench](https://www.weimengding.online/projects/personal-workbench) | A collection of personal tools for organising tasks and data, with an emphasis on repeatable collection and recoverable uploads. |
 | [repo-context-kit](https://github.com/wilsonnnnnd/repo-context-kit) | An MCP and CLI toolkit that gives AI coding tools focused repository context, task worksets, and verification guidance. [Available on npm](https://www.npmjs.com/package/repo-context-kit). |
-| [Obsidian MCP](https://github.com/wilsonnnnnd/obsidian_MCP) | A local knowledge workflow for finding project context and safely maintaining notes across AI tools. |
+| [Obsidian MCP](https://www.weimengding.online/projects/obsidian-mcp) | A local knowledge workflow for finding project context and safely maintaining notes across AI tools. |
 
 ## Tools I work with
 
